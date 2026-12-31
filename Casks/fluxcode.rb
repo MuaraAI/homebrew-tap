@@ -1,8 +1,8 @@
 cask "fluxcode" do
-  version "0.0.1-pre.29"
-  sha256 "0ebff7af272a068d82478ab97d2f635afc319df980df5b06b9e398d6139c86a5"
+  version "0.0.1-pre.30"
+  sha256 "7e720e89fe194097efbb497db3197305471d939c4ff63ed8b98f60b6279587b2"
 
-  url "https://github.com/MuaraAI/FluxCode/releases/download/v0.0.1-pre.29/FluxCode-v0.0.1-pre.29-macos-universal.dmg"
+  url "https://github.com/MuaraAI/FluxCode/releases/download/v0.0.1-pre.30/FluxCode-v0.0.1-pre.30-macos-universal.dmg"
   name "FluxCode"
   desc "Lightweight native code editor built with Rust and GPUI"
   homepage "https://fluxcode.muaraai.com"
